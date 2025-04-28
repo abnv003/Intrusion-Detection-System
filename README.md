@@ -23,3 +23,24 @@ Intrusion Detection Dashboard is a Flask-based web application that empowers sec
 Overall, this project demonstrates a full ML‐powered pipeline—from data ingestion through PCA and classification to an end-user visualization—packaged in a sleek, responsive web interface ready for local use or cloud deployment.
 
 
+Repository Structure 
+
+ids-dashboard/
+├── app.py
+├── model/
+│   ├── rrf_model.pkl
+│   ├── pca_model.pkl
+│   └── pca_input_columns.pkl
+├── templates/
+│   └── dashboard.html
+├── static/
+│   └── style.css
+├── uploads/              # stores user‐uploaded CSVs
+├── test_data/            # sample CSVs (raw + PCA‐ready)
+├── requirements.txt
+└── README.md
+
+
+
+
+
